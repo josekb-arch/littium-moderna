@@ -85,7 +85,7 @@
 
   var COLIMG = { "argollas-clasicas": "https://cdn.shopify.com/s/files/1/0139/4121/1190/products/56fe671b-befc-4d68-96c1-c6d1e6afd4a3.jpg?v=1586991115" };
   function home() {
-    var order = ["anillos-de-compromiso-arma-tu-anillo", "argollas-el-y-ella", "argollas-de-tungsteno", "argollas-clasicas", "argollas-de-titanio", "churumbelas-de-diamante", "arras", "argollas-de-cobalto", "anillos-de-hombre"];
+    var order = ["anillos-de-compromiso-arma-tu-anillo", "argollas-el-y-ella", "argollas-de-tungsteno", "argollas-clasicas", "argollas-de-titanio", "churumbelas-de-diamante"];
     $("#cols").innerHTML = order.map(col).filter(Boolean).map(function (c) {
       var ci = COLIMG[c.handle] || c.image; var csz = "(max-width:560px) 92vw, (max-width:1000px) 46vw, 31vw";
       return '<a class="bc rv" href="' + cl(c.handle) + '"><div class="im"><img loading="lazy" decoding="async" width="800" height="800" alt="' + esc(c.title) + '" src="' + sized(ci, 600) + '" srcset="' + srcset(ci, [400, 600, 900, 1200]) + '" sizes="' + csz + '"></div><div class="t"><h3>' + esc(c.title) + '</h3><small>' + c.count + ' piezas</small></div></a>';
