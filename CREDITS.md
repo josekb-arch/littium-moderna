@@ -1,13 +1,13 @@
 # Créditos
 
 ## Video de portada
-- Título: "A Diamond Ring Inside a Ring Box" (unas manos abren un estuche turquesa y se ve el anillo de compromiso con diamante; fondo oscuro)
-- Fuente: https://www.pexels.com/video/a-diamond-ring-inside-a-ring-box-9180716/
-- Autor: whiterecord (Pexels)
+- Título: "Close Up Shot of a Person Making Jewelry" (manos de un joyero trabajando un anillo de oro con una herramienta rotativa en el taller)
+- Fuente: https://www.pexels.com/video/close-up-shot-of-a-person-making-jewelry-6262813/
+- Autor: Tima Miroshnichenko (Pexels)
 - Licencia: Pexels License (gratis, uso comercial permitido, sin atribución obligatoria): https://www.pexels.com/license/
-- Original: 3840x2160, 25 fps, 13.4 s, a color. Recomprimido con ffmpeg, sin audio y a color:
+- Original: 3840x2160, 25 fps, 17.5 s, a color. Recomprimido con ffmpeg, sin audio y a color:
   - `media/hero-1280.mp4` / `media/hero-1280.webm` (escritorio, 1280x720)
-  - `media/hero-720.mp4` / `media/hero-720.webm` (celular, recorte vertical centrado, 684 px de ancho)
+  - `media/hero-720.mp4` / `media/hero-720.webm` (celular, recorte vertical, 684 px de ancho)
   - `media/hero-poster.webp`, `media/hero-poster-m.webp` (pósters)
 
 ## Datos y fotos de producto
