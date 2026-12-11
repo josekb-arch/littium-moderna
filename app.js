@@ -129,7 +129,7 @@
   function product() {
     var h = q("p") || "", p = prod(h), root = $("#pd");
     if (!p) { root.innerHTML = '<div><h1 style="font-size:48px">Producto no encontrado</h1><p><a class="btn line" href="index.html">Volver</a></p></div>'; return; }
-    fetch("data/product-detail.json?v=1").then(function (r) { return r.json(); }).then(function (D) {
+    fetch("data/product-detail.json?v=2").then(function (r) { return r.json(); }).then(function (D) {
       var d = D[h] || { images: p.images, description: [], options: [] };
       document.title = p.title + " · Littium Joyería";
       var cc = p.collections[0] ? col(p.collections[0]) : null;
@@ -148,7 +148,7 @@
     });
   }
 
-  fetch("data/catalog-lite.json?v=1").then(function (r) { return r.json(); }).then(function (d) {
+  fetch("data/catalog-lite.json?v=2").then(function (r) { return r.json(); }).then(function (d) {
     C = d; chrome(); initLenis();
     var pg = document.body.dataset.page;
     if (pg === "home") { hero(); home(); } else if (pg === "collection") collection(); else product();

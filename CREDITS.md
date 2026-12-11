@@ -1,14 +1,14 @@
 # Créditos
 
 ## Video de portada
-- Título: "A Man Proposing to a Woman" (propuesta de matrimonio sorpresa en una cocina)
-- Fuente: https://www.pexels.com/video/a-man-proposing-to-a-woman-9058354/
-- Autor: SHVETS production (Pexels)
+- Título: "Elegant Wedding Party at Indoor Venue" (novios con su cortejo de boda en un salón; hombres con traje y lentes oscuros, damas de honor)
+- Fuente: https://www.pexels.com/video/elegant-wedding-party-at-indoor-venue-38704109/
+- Autor: Victoria Ofere (Pexels)
 - Licencia: Pexels License (gratis, uso comercial permitido, sin atribución obligatoria): https://www.pexels.com/license/
-- Archivo original descargado de Pexels (hd 1920x1080, 25 fps, 9.6 s) y recomprimido con ffmpeg, sin audio:
-  - `media/hero-1280.mp4` / `media/hero-1280.webm` (escritorio)
-  - `media/hero-720.mp4` / `media/hero-720.webm` (celular, recorte vertical, 640 px de ancho)
-  - `media/hero-poster.webp`, `media/hero-poster-m.webp` (póster)
+- Original: vertical 2160x3840, 24 fps, 14 s. Editado con ffmpeg: recorte a los primeros 6.2 s, convertido a blanco y negro (hue=s=0) con un poco más de contraste, sin audio:
+  - `media/hero-1280.mp4` / `media/hero-1280.webm` (escritorio, recorte horizontal 1280x720)
+  - `media/hero-720.mp4` / `media/hero-720.webm` (celular, vertical 720 px de ancho)
+  - `media/hero-poster.webp`, `media/hero-poster-m.webp` (pósters en blanco y negro)
 
 ## Datos y fotos de producto
 Nombres, precios, textos y fotos vienen de https://littium.com (tienda de Littium Joyería, propiedad de su dueño). Las fotos se cargan desde el CDN de Shopify. Este sitio no modifica la tienda.
