@@ -1,8 +1,7 @@
 (function () {
   "use strict";
   var STORE = "https://littium.com", MAIL = "ventas@argollas.com";
-  var D1 = "https://josekb-arch.github.io/disenador-anillos/", D2 = "https://josekb-arch.github.io/ai-anillos/";
-  var C = null, DET = null;
+    var C = null, DET = null;
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var hasG = !!(window.gsap && window.ScrollTrigger);
   var motion = hasG && !reduce, lenis = null;
@@ -25,8 +24,8 @@
   function card(p) {
     var a = p.images[0], b = p.images[1], sz = "(max-width:1000px) 50vw, 23vw";
     return '<a class="pc rv" href="' + pl(p.handle) + '"><div class="im">' +
-      (a ? '<img class="a" loading="lazy" decoding="async" width="600" height="750" alt="' + esc(p.title) + '" src="' + sized(a, 480) + '" srcset="' + srcset(a, [360, 540, 800]) + '" sizes="' + sz + '">' : "") +
-      (b ? '<img class="b" loading="lazy" decoding="async" width="600" height="750" alt="" src="' + sized(b, 480) + '" srcset="' + srcset(b, [360, 540, 800]) + '" sizes="' + sz + '">' : "") +
+      (a ? '<img class="a" loading="lazy" decoding="async" width="600" height="600" alt="' + esc(p.title) + '" src="' + sized(a, 480) + '" srcset="' + srcset(a, [360, 540, 800]) + '" sizes="' + sz + '">' : "") +
+      (b ? '<img class="b" loading="lazy" decoding="async" width="600" height="600" alt="" src="' + sized(b, 480) + '" srcset="' + srcset(b, [360, 540, 800]) + '" sizes="' + sz + '">' : "") +
       '</div><div class="m"><h3>' + esc(p.title) + '</h3>' + (p.officialTitle && p.officialTitle.toLowerCase() !== p.title.toLowerCase() ? '<div class="sub">' + esc(p.officialTitle) + '</div>' : (p.subtitle ? '<div class="sub">' + esc(p.subtitle) + '</div>' : '')) + '<div class="pr">' + price(p) + '</div></div></a>';
   }
 
@@ -43,8 +42,8 @@
       '<div class="it"><a class="top" href="' + STORE + '/pages/cotizaciones">Cotizaciones</a></div>' +
       '<div class="it"><a class="top" href="' + pl("tarjeta-de-regalo") + '">Tarjeta de regalo</a></div>';
     var drawer = '<div class="g">Colecciones</div>' + C.collections.map(function (c) { return '<a href="' + cl(c.handle) + '">' + esc(c.title) + '</a>'; }).join("") +
-      '<div class="g">Más</div><a href="' + pl("tarjeta-de-regalo") + '">Tarjeta de regalo</a><a href="' + STORE + '/pages/cotizaciones">Cotizaciones</a><a href="' + D1 + '">Diseña tu anillo</a><a href="mailto:' + MAIL + '" style="font-size:22px">' + MAIL + '</a>';
-    $("#chrome-header").innerHTML = '<header class="site"><div class="wrap bar"><a class="logo" href="index.html" aria-label="Littium Joyería"><img class="lt" src="img/logo-light.png" alt="Littium Joyeros" width="116" height="43"><img class="dk" src="img/logo.png" alt="" width="116" height="43"></a><nav class="main" aria-label="Principal">' + nav + '</nav><div class="nav-r"><a class="cta" href="' + D1 + '">Diseña tu anillo</a><button class="hamb" type="button" aria-label="Menú" aria-expanded="false"><i></i><i></i></button></div></div></header><div class="drawer" aria-hidden="true">' + drawer + '</div>';
+      '<div class="g">Más</div><a href="' + pl("tarjeta-de-regalo") + '">Tarjeta de regalo</a><a href="' + STORE + '/pages/cotizaciones">Cotizaciones</a><a href="mailto:' + MAIL + '" style="font-size:22px">' + MAIL + '</a>';
+    $("#chrome-header").innerHTML = '<header class="site"><div class="wrap bar"><a class="logo" href="index.html" aria-label="Littium Joyería"><img class="lt" src="img/logo-light.png" alt="Littium Joyeros" width="116" height="43"><img class="dk" src="img/logo.png" alt="" width="116" height="43"></a><nav class="main" aria-label="Principal">' + nav + '</nav><div class="nav-r"><a class="cta" href="' + STORE + '/pages/cotizaciones">Cotizaciones</a><button class="hamb" type="button" aria-label="Menú" aria-expanded="false"><i></i><i></i></button></div></div></header><div class="drawer" aria-hidden="true">' + drawer + '</div>';
     $("#chrome-footer").innerHTML = '<footer class="site"><div class="wrap"><div class="cols"><div><a class="logo" href="index.html"><img src="img/logo-light.png" alt="Littium Joyeros" width="108" height="40"></a><p>En Joyería Littium son fabricantes directos en argollas de matrimonio y hermosos anillos de compromiso, todo elaborado artesanalmente.</p></div>' +
       '<div><h4>Littium</h4><ul><li><a href="' + STORE + '/pages/sobre-littium">Sobre Littium</a></li><li><a href="' + STORE + '/pages/politica-de-privacidad">Política de privacidad</a></li><li><a href="' + STORE + '/pages/contacto">Contacto</a></li></ul></div>' +
       '<div><h4>Atención al cliente</h4><ul><li><a href="' + STORE + '/pages/faqs">FAQs</a></li><li><a href="' + STORE + '/pages/cambios-y-devoluciones">Cambios y devoluciones</a></li><li><a href="' + STORE + '/pages/formas-de-pago">Formas de pago</a></li><li><a href="' + STORE + '/pages/medidor-de-argollas">Medidor de argollas</a></li></ul></div>' +
@@ -84,10 +83,12 @@
     }
   }
 
+  var COLIMG = { "argollas-clasicas": "https://cdn.shopify.com/s/files/1/0139/4121/1190/products/56fe671b-befc-4d68-96c1-c6d1e6afd4a3.jpg?v=1586991115" };
   function home() {
     var order = ["anillos-de-compromiso-arma-tu-anillo", "argollas-el-y-ella", "argollas-de-tungsteno", "argollas-clasicas", "argollas-de-titanio", "churumbelas-de-diamante", "arras", "argollas-de-cobalto", "anillos-de-hombre"];
     $("#cols").innerHTML = order.map(col).filter(Boolean).map(function (c) {
-      return '<a class="bc rv" href="' + cl(c.handle) + '"><img loading="lazy" decoding="async" width="800" height="800" alt="" src="' + sized(c.image, 900) + '"><div class="t"><h3>' + esc(c.title) + '</h3><small>' + c.count + ' piezas</small></div></a>';
+      var ci = COLIMG[c.handle] || c.image; var csz = "(max-width:560px) 92vw, (max-width:1000px) 46vw, 31vw";
+      return '<a class="bc rv" href="' + cl(c.handle) + '"><div class="im"><img loading="lazy" decoding="async" width="800" height="800" alt="' + esc(c.title) + '" src="' + sized(ci, 600) + '" srcset="' + srcset(ci, [400, 600, 900, 1200]) + '" sizes="' + csz + '"></div><div class="t"><h3>' + esc(c.title) + '</h3><small>' + c.count + ' piezas</small></div></a>';
     }).join("");
     var byOff = {}; C.products.forEach(function (p) { byOff[p.officialTitle.toLowerCase()] = p; });
     var sets = {
@@ -129,11 +130,11 @@
   function product() {
     var h = q("p") || "", p = prod(h), root = $("#pd");
     if (!p) { root.innerHTML = '<div><h1 style="font-size:48px">Producto no encontrado</h1><p><a class="btn line" href="index.html">Volver</a></p></div>'; return; }
-    fetch("data/product-detail.json?v=4").then(function (r) { return r.json(); }).then(function (D) {
+    fetch("data/product-detail.json?v=5").then(function (r) { return r.json(); }).then(function (D) {
       var d = D[h] || { images: p.images, description: [], options: [] };
       document.title = p.title + " · Littium Joyería";
       var cc = p.collections[0] ? col(p.collections[0]) : null;
-      root.innerHTML = '<div class="gal"><div class="th">' + d.images.map(function (u, i) { return '<button type="button" class="' + (i ? "" : "on") + '" aria-label="Foto ' + (i + 1) + '"><img loading="lazy" width="84" height="84" alt="" src="' + sized(u, 160) + '"></button>'; }).join("") + '</div><div class="mainim"><img id="mi" width="900" height="900" alt="' + esc(p.title) + '" src="' + sized(d.images[0], 900) + '" srcset="' + srcset(d.images[0], [600, 900, 1200]) + '" sizes="(max-width:1000px) 100vw, 50vw" fetchpriority="high"></div></div>' +
+      root.innerHTML = '<div class="gal"><div class="th">' + d.images.map(function (u, i) { return '<button type="button" class="' + (i ? "" : "on") + '" aria-label="Foto ' + (i + 1) + '"><img loading="lazy" width="84" height="84" alt="" src="' + sized(u, 160) + '" srcset="' + srcset(u, [120, 200, 320]) + '" sizes="84px"></button>'; }).join("") + '</div><div class="mainim"><img id="mi" width="900" height="900" alt="' + esc(p.title) + '" src="' + sized(d.images[0], 900) + '" srcset="' + srcset(d.images[0], [480, 720, 960, 1400]) + '" sizes="(max-width:1000px) 92vw, 52vw" fetchpriority="high"></div></div>' +
         '<div class="info"><div class="crumbs"><a href="index.html">Inicio</a>' + (cc ? ' / <a href="' + cl(cc.handle) + '">' + esc(cc.title) + '</a>' : "") + '</div><h1>' + esc(p.title) + '</h1><div class="code">' + esc(p.officialTitle) + (p.subtitle ? " · " + esc(p.subtitle) : "") + '</div>' +
         '<div class="price">' + price(p) + ' <small>' + (p.priceMax > p.priceMin ? "según opciones · hasta " + money(p.priceMax) : "") + '</small></div>' +
         '<div class="desc">' + d.description.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + '</div>' +
@@ -141,14 +142,14 @@
         '<div class="buy"><a class="btn solid" href="' + STORE + '/products/' + encodeURIComponent(p.handle) + '">Comprar <span class="ar">→</span></a><a class="btn line" href="mailto:' + MAIL + '?subject=' + encodeURIComponent("Cotización: " + p.title) + '">Cotizar</a></div>' +
         '<div class="note">Elige las opciones y paga en littium.com.</div><div class="perks"><span>✓ Garantía online en todos los productos</span><span>✓ Envíos asegurados a todo México, sin costo</span><span>✓ Compra segura con PayPal y tarjetas bancarias</span></div></div>';
       var mi = $("#mi");
-      $$(".th button").forEach(function (b, i) { b.addEventListener("click", function () { $$(".th button").forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on"); mi.src = sized(d.images[i], 900); mi.srcset = srcset(d.images[i], [600, 900, 1200]); }); });
+      $$(".th button").forEach(function (b, i) { b.addEventListener("click", function () { $$(".th button").forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on"); mi.src = sized(d.images[i], 900); mi.srcset = srcset(d.images[i], [480, 720, 960, 1400]); }); });
       var rel = cc ? inCol(cc.handle).filter(function (x) { return x.handle !== h; }).slice(0, 4) : [];
       $("#rel").innerHTML = rel.map(card).join(""); reveal();
       if (motion) gsap.from(".info>*", { y: 24, opacity: 0, duration: 1, stagger: .07, ease: "power3.out" });
     });
   }
 
-  fetch("data/catalog-lite.json?v=4").then(function (r) { return r.json(); }).then(function (d) {
+  fetch("data/catalog-lite.json?v=5").then(function (r) { return r.json(); }).then(function (d) {
     C = d; chrome(); initLenis();
     var pg = document.body.dataset.page;
     if (pg === "home") { hero(); home(); } else if (pg === "collection") collection(); else product();
